@@ -62,7 +62,7 @@ function fastifyAccepts (fastify, options, done) {
 }
 
 module.exports = fp(fastifyAccepts, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/accepts'
 })
 module.exports.default = fastifyAccepts
