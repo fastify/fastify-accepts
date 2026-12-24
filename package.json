@@ -1,6 +1,6 @@
 {
   "name": "@fastify/accepts",
-  "version": "5.0.7",
+  "version": "6.0.0-rc.0",
   "description": "Add accept parser to fastify",
   "main": "index.js",
   "type": "commonjs",
